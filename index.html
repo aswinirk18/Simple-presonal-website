@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+       
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+       
+        header {
+            background-color: #1e1e50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #f4d03f;
+        }
+
+      
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        section h2 {
+            margin-bottom: 15px;
+            color: #1e1e50;
+        }
+
+      
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            flex: 1 1 300px;
+            background-color: #fefefe;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        
+        footer {
+            background-color: #1e1e50;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        
+        @media (max-width: 600px) {
+            nav ul {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .cards {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+   
+    <header>
+        <h1>Aswini's Portfolio</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! I am Aswini, a beginner web developer learning HTML and CSS. I enjoy creating clean, simple, and responsive web designs that are easy to use and visually appealing.</p>
+        </section>
+
+        
+        <section id="projects">
+            <h2>My Projects</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Project 1</h3>
+                    <p>A simple portfolio website designed with HTML and CSS.</p>
+                </div>
+                <div class="card">
+                    <h3>Project 2</h3>
+                    <p>A responsive blog page template with clean layout and navigation.</p>
+                </div>
+                <div class="card">
+                    <h3>Project 3</h3>
+                    <p>A product landing page with hero section and feature cards.</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>You can reach me via email at <a href="mailto:aswinirk.it24@bitsathy.ac.in">aswinirk.it24@bitsathy.ac.in</a>.</p>
+            <p>You can reach me via contact at <a href="+918248898174">+918248898174</a>.</p>
+        </section>
+    </main>
+
+    
+    <footer>
+        <p>&copy; 2026 Aswini R K. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
